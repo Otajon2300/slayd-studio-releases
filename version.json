@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "url": "https://t.me/dasturbyotash",
+  "notes": "",
+  "prices": {
+    "LITE": {"month": 49000, "year": 249000, "life": 399000},
+    "PRO": {"month": 99000, "year": 499000, "life": 899000}
+  },
+  "discount": {"percent": 30, "enabled": true},
+  "telegram": "otajon2300",
+  "channel": "dasturbyotash",
+  "studio_price": 2000000
+}
