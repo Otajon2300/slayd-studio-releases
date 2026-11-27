@@ -3,11 +3,32 @@
   "url": "https://t.me/dasturbyotash",
   "notes": "",
   "prices": {
-    "LITE": {"month": 49000, "year": 249000, "life": 399000},
-    "PRO": {"month": 99000, "year": 499000, "life": 899000}
+    "LITE": {
+      "month": 49000,
+      "year": 249000,
+      "life": 399000
+    },
+    "PRO": {
+      "month": 99000,
+      "year": 499000,
+      "life": 899000
+    }
   },
-  "discount": {"percent": 30, "enabled": true},
+  "discount": {
+    "percent": 30,
+    "enabled": true
+  },
   "telegram": "otajon2300",
   "channel": "dasturbyotash",
-  "studio_price": 2000000
+  "studio_price": 2000000,
+  "setup": {
+    "url": "https://github.com/Otajon2300/slayd-studio-releases/releases/download/v1.0.0/SlaydStudio_Update_1.0.0_setup.exe",
+    "sha256": "062167d73bba873ba3afd9f9a27aad44c6ba17b5842968df0719c1d1dee669e2",
+    "size": 219282187
+  },
+  "pro_setup": {
+    "url": "https://github.com/Otajon2300/slayd-studio-releases/releases/download/v1.0.0/SlaydStudio_Pro_1.0.0_setup.exe",
+    "sha256": "e710d710871d00af288da1a057c62fb767a13ed6f231582a1b65a188b835fb04",
+    "size": 979233210
+  }
 }
